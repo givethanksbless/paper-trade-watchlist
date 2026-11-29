@@ -1,15 +1,13 @@
 # Paper Trade Demo Status
 
-Generated: 2026-11-29 17:15 UTC
+Generated: 2026-11-29 23:26 UTC
 
-Balance: $1944.65 (start $1000.00, net +944.65)
-Closed trades: 57  Wins: 31  Losses: 26  Win rate: 54.4%
-Open positions: 0
+Balance: $2263.87 (start $1000.00, net +1263.87)
+Closed trades: 51  Wins: 31  Losses: 20  Win rate: 60.8%
+Open positions: 1
 
 ## Open positions
-- (none)
+- [XNOUSDT] SHORT  entry=0.295000  sl=0.297072  tp=0.285675  risk=$20.00  opened=2026-11-29 18:15 UTC
 
 ## Closed in last 24h
-- [COMPUSDT] LONG  LOSS  entry=17.930000  risk=$20.00  pnl=$-40.51  closed=2026-11-28 21:50 UTC
-- [COMPUSDT] LONG  LOSS  entry=17.860000  risk=$20.00  pnl=$-65.86  closed=2026-11-29 00:05 UTC
-- [COMPUSDT] LONG  LOSS  entry=17.770000  risk=$20.00  pnl=$-35.14  closed=2026-11-29 09:50 UTC
+- [ILVUSDT] LONG  LOSS  entry=2.240000  risk=$20.00  pnl=$-58.13  closed=2026-11-29 04:00 UTC
