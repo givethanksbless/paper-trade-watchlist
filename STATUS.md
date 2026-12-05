@@ -1,13 +1,13 @@
 # Paper Trade Demo Status
 
-Generated: 2026-12-05 03:56 UTC
+Generated: 2026-12-05 12:48 UTC
 
-Balance: $2198.54 (start $1000.00, net +1198.54)
-Closed trades: 54  Wins: 32  Losses: 22  Win rate: 59.3%
-Open positions: 0
+Balance: $1808.00 (start $1000.00, net +808.00)
+Closed trades: 49  Wins: 27  Losses: 22  Win rate: 55.1%
+Open positions: 1
 
 ## Open positions
-- (none)
+- [SYSUSDT] LONG  entry=0.002580  sl=0.002569  tp=0.002629  risk=$20.00  opened=2026-12-05 04:35 UTC
 
 ## Closed in last 24h
-- [SYSUSDT] LONG  LOSS  entry=0.002580  risk=$20.00  pnl=$-41.62  closed=2026-12-05 03:15 UTC
+- [SYSUSDT] LONG  LOSS  entry=0.002580  risk=$20.00  pnl=$-41.62  closed=2026-12-05 03:05 UTC
