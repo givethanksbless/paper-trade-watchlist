@@ -1,9 +1,9 @@
 # Paper Trade Demo Status
 
-Generated: 2026-12-23 00:00 UTC
+Generated: 2026-12-23 06:42 UTC
 
-Balance: $1203.39 (start $1000.00, net +203.39)
-Closed trades: 43  Wins: 17  Losses: 26  Win rate: 39.5%
+Balance: $1252.63 (start $1000.00, net +252.63)
+Closed trades: 32  Wins: 13  Losses: 19  Win rate: 40.6%
 Open positions: 0
 
 ## Open positions
