@@ -1,244 +1,277 @@
 {
-  "generated_at_ms": 1798309834825,
-  "balance": 1217.8162,
+  "generated_at_ms": 1798324268276,
+  "balance": 915.2364,
   "open_positions": {},
   "closed_trades": [
     {
-      "entry_t": 1794994500000,
-      "exit_t": 1795016100000,
+      "entry_t": 1794995400000,
+      "exit_t": 1795014300000,
       "r": 4.5,
-      "stop_pct": 0.0022309992383668905,
+      "stop_pct": 0.0021942733920593802,
       "is_buy": false,
       "entry_price": 0.03703,
       "symbol": "ONTUSDT",
       "risk_dollars": 20.0,
-      "pnl": 63.1062
+      "pnl": 62.6561
     },
     {
-      "entry_t": 1794964800000,
-      "exit_t": 1795026900000,
+      "entry_t": 1794979200000,
+      "exit_t": 1795027800000,
       "r": 4.5,
-      "stop_pct": 0.003990970348721145,
+      "stop_pct": 0.0026206549763239466,
       "is_buy": false,
       "entry_price": 18.29,
       "symbol": "COMPUSDT",
       "risk_dollars": 20.0,
-      "pnl": 74.9661
+      "pnl": 67.105
     },
     {
-      "entry_t": 1795094400000,
-      "exit_t": 1795145700000,
+      "entry_t": 1795095300000,
+      "exit_t": 1795146600000,
       "r": 4.5,
-      "stop_pct": 0.004335328021047285,
+      "stop_pct": 0.004419989354778559,
       "is_buy": true,
       "entry_price": 0.31,
       "symbol": "XNOUSDT",
       "risk_dollars": 20.0,
-      "pnl": 76.1602
+      "pnl": 76.4253
     },
     {
-      "entry_t": 1795137600000,
-      "exit_t": 1795186200000,
-      "r": 4.5,
-      "stop_pct": 0.0044922080612736165,
-      "is_buy": false,
-      "entry_price": 17.68,
-      "symbol": "COMPUSDT",
-      "risk_dollars": 20.0,
-      "pnl": 76.6435
-    },
-    {
-      "entry_t": 1795105200000,
-      "exit_t": 1795188900000,
+      "entry_t": 1795106100000,
+      "exit_t": 1795189800000,
       "r": -1.0,
-      "stop_pct": 0.0038617545266144,
+      "stop_pct": 0.0038615977244521368,
       "is_buy": true,
       "entry_price": 0.002487,
       "symbol": "CELRUSDT",
       "risk_dollars": 20.0,
-      "pnl": -35.537
+      "pnl": -35.5376
     },
     {
-      "entry_t": 1795305000000,
-      "exit_t": 1795334700000,
+      "entry_t": 1795305900000,
+      "exit_t": 1795335600000,
       "r": -1.0,
-      "stop_pct": 0.00690848538264723,
+      "stop_pct": 0.00668636019001464,
       "is_buy": false,
       "entry_price": 0.1798,
       "symbol": "CRVUSDT",
       "risk_dollars": 20.0,
-      "pnl": -28.685
+      "pnl": -28.9735
     },
     {
-      "entry_t": 1795388700000,
-      "exit_t": 1795394100000,
+      "entry_t": 1795386900000,
+      "exit_t": 1795392300000,
       "r": 4.5,
-      "stop_pct": 0.003002316270002276,
+      "stop_pct": 0.0030070930509252026,
       "is_buy": false,
       "entry_price": 2.19,
       "symbol": "ILVUSDT",
       "risk_dollars": 20.0,
-      "pnl": 70.0154
+      "pnl": 70.0472
     },
     {
-      "entry_t": 1795364400000,
-      "exit_t": 1795402200000,
+      "entry_t": 1795365300000,
+      "exit_t": 1795400400000,
       "r": 4.5,
-      "stop_pct": 0.0038291771253929786,
+      "stop_pct": 0.003771383220962412,
       "is_buy": false,
       "entry_price": 1.023,
       "symbol": "LPTUSDT",
       "risk_dollars": 20.0,
-      "pnl": 74.3308
+      "pnl": 74.0907
     },
     {
-      "entry_t": 1795364400000,
-      "exit_t": 1795431900000,
+      "entry_t": 1795365300000,
+      "exit_t": 1795432800000,
       "r": 4.5,
-      "stop_pct": 0.001964154382158045,
+      "stop_pct": 0.0018999388901730664,
       "is_buy": false,
       "entry_price": 0.01104,
       "symbol": "AUDIOUSDT",
       "risk_dollars": 20.0,
-      "pnl": 59.4525
+      "pnl": 58.42
     },
     {
-      "entry_t": 1795394100000,
-      "exit_t": 1795440000000,
+      "entry_t": 1795400400000,
+      "exit_t": 1795440900000,
       "r": -1.0,
-      "stop_pct": 0.0024567089793455983,
+      "stop_pct": 0.0024539203705044904,
       "is_buy": false,
-      "entry_price": 17.33,
+      "entry_price": 17.22,
       "symbol": "COMPUSDT",
       "risk_dollars": 20.0,
-      "pnl": -44.4229
+      "pnl": -44.4507
     },
     {
-      "entry_t": 1795345500000,
-      "exit_t": 1795440000000,
+      "entry_t": 1795343700000,
+      "exit_t": 1795440900000,
       "r": -1.0,
-      "stop_pct": 0.006339127105119057,
+      "stop_pct": 0.0065758855786809175,
       "is_buy": false,
       "entry_price": 0.1835,
       "symbol": "CRVUSDT",
       "risk_dollars": 20.0,
-      "pnl": -29.465
+      "pnl": -29.1242
     },
     {
-      "entry_t": 1795369800000,
-      "exit_t": 1795448100000,
+      "entry_t": 1795368000000,
+      "exit_t": 1795449000000,
       "r": -1.0,
-      "stop_pct": 0.00408227986028433,
+      "stop_pct": 0.004107116885033262,
       "is_buy": false,
       "entry_price": 0.0475,
       "symbol": "FLUXUSDT",
       "risk_dollars": 20.0,
-      "pnl": -34.6977
+      "pnl": -34.6088
     },
     {
-      "entry_t": 1795445400000,
-      "exit_t": 1795458900000,
+      "entry_t": 1795446300000,
+      "exit_t": 1795457100000,
       "r": 4.5,
-      "stop_pct": 0.0013074361047270976,
+      "stop_pct": 0.0012926501884612078,
       "is_buy": false,
       "entry_price": 0.1863,
       "symbol": "CRVUSDT",
       "risk_dollars": 20.0,
-      "pnl": 44.1087
+      "pnl": 43.5837
     },
     {
-      "entry_t": 1795480500000,
-      "exit_t": 1795515600000,
+      "entry_t": 1795478700000,
+      "exit_t": 1795516500000,
       "r": 4.5,
-      "stop_pct": 0.0005155128947330567,
+      "stop_pct": 0.0005186091719285637,
       "is_buy": false,
       "entry_price": 0.301,
       "symbol": "XNOUSDT",
       "risk_dollars": 20.0,
-      "pnl": -26.3889
+      "pnl": -25.6941
     },
     {
-      "entry_t": 1795450800000,
-      "exit_t": 1795534500000,
+      "entry_t": 1795451700000,
+      "exit_t": 1795535400000,
       "r": -1.0,
-      "stop_pct": 0.0037529542139498975,
+      "stop_pct": 0.0037497517578308085,
       "is_buy": false,
       "entry_price": 0.002002,
       "symbol": "CELRUSDT",
       "risk_dollars": 20.0,
-      "pnl": -35.9874
+      "pnl": -36.0011
     },
     {
-      "entry_t": 1795504800000,
-      "exit_t": 1795534500000,
-      "r": -1.0,
-      "stop_pct": 0.00048101846784752395,
-      "is_buy": true,
-      "entry_price": 0.01098,
+      "entry_t": 1795440900000,
+      "exit_t": 1795535400000,
+      "r": 4.5,
+      "stop_pct": 0.0023026654564127775,
+      "is_buy": false,
+      "entry_price": 0.01104,
       "symbol": "AUDIOUSDT",
       "risk_dollars": 20.0,
-      "pnl": -140.0
+      "pnl": 63.9432
     },
     {
-      "entry_t": 1795845000000,
-      "exit_t": 1795858500000,
+      "entry_t": 1795643400000,
+      "exit_t": 1795727100000,
       "r": -1.0,
-      "stop_pct": 0.0017040816254721089,
+      "stop_pct": 0.022073665829792068,
+      "is_buy": true,
+      "entry_price": 0.00285,
+      "symbol": "SYSUSDT",
+      "risk_dollars": 20.0,
+      "pnl": -22.7182
+    },
+    {
+      "entry_t": 1795845900000,
+      "exit_t": 1795859400000,
+      "r": -1.0,
+      "stop_pct": 0.0015961883789241006,
       "is_buy": true,
       "entry_price": 2.26,
       "symbol": "ILVUSDT",
       "risk_dollars": 20.0,
-      "pnl": -55.2096
+      "pnl": -57.5895
     },
     {
-      "entry_t": 1795869300000,
-      "exit_t": 1795923300000,
+      "entry_t": 1795845900000,
+      "exit_t": 1795902600000,
       "r": -1.0,
-      "stop_pct": 0.0014338588673864343,
+      "stop_pct": 0.0029257324943645674,
+      "is_buy": true,
+      "entry_price": 17.93,
+      "symbol": "COMPUSDT",
+      "risk_dollars": 20.0,
+      "pnl": -40.5077
+    },
+    {
+      "entry_t": 1795908000000,
+      "exit_t": 1795910700000,
+      "r": -1.0,
+      "stop_pct": 0.001308339522339194,
+      "is_buy": true,
+      "entry_price": 17.86,
+      "symbol": "COMPUSDT",
+      "risk_dollars": 20.0,
+      "pnl": -65.8597
+    },
+    {
+      "entry_t": 1795864800000,
+      "exit_t": 1795924200000,
+      "r": -1.0,
+      "stop_pct": 0.0015736098245774258,
       "is_buy": true,
       "entry_price": 2.24,
       "symbol": "ILVUSDT",
       "risk_dollars": 20.0,
-      "pnl": -61.8451
+      "pnl": -58.1289
     },
     {
-      "entry_t": 1795850400000,
-      "exit_t": 1795928700000,
+      "entry_t": 1795851300000,
+      "exit_t": 1795929600000,
       "r": -1.0,
-      "stop_pct": 0.003449799378042545,
+      "stop_pct": 0.0036196549754273217,
       "is_buy": true,
       "entry_price": 1.061,
       "symbol": "LPTUSDT",
       "risk_dollars": 20.0,
-      "pnl": -37.3923
+      "pnl": -36.5762
     },
     {
-      "entry_t": 1795974600000,
-      "exit_t": 1796061000000,
+      "entry_t": 1795916100000,
+      "exit_t": 1795945800000,
+      "r": -1.0,
+      "stop_pct": 0.003964185545464825,
+      "is_buy": true,
+      "entry_price": 17.77,
+      "symbol": "COMPUSDT",
+      "risk_dollars": 20.0,
+      "pnl": -35.1355
+    },
+    {
+      "entry_t": 1795975500000,
+      "exit_t": 1796061900000,
       "r": 4.5,
-      "stop_pct": 0.0071720266048890665,
+      "stop_pct": 0.007025750341338116,
       "is_buy": false,
       "entry_price": 0.295,
       "symbol": "XNOUSDT",
       "risk_dollars": 20.0,
-      "pnl": 81.6342
+      "pnl": 81.46
     },
     {
-      "entry_t": 1796142000000,
-      "exit_t": 1796304000000,
-      "r": 4.5,
-      "stop_pct": 0.008491822026424801,
+      "entry_t": 1796142900000,
+      "exit_t": 1796250900000,
+      "r": -1.0,
+      "stop_pct": 0.004386437121119819,
       "is_buy": false,
-      "entry_price": 0.002001,
-      "symbol": "CELRUSDT",
+      "entry_price": 0.01044,
+      "symbol": "AUDIOUSDT",
       "risk_dollars": 20.0,
-      "pnl": 82.9344
+      "pnl": -33.6785
     },
     {
-      "entry_t": 1796112300000,
-      "exit_t": 1796304000000,
+      "entry_t": 1796110500000,
+      "exit_t": 1796302200000,
       "r": 4.5,
-      "stop_pct": 0.0004430265642731239,
+      "stop_pct": 0.00044413758916628915,
       "is_buy": false,
       "entry_price": 0.05,
       "symbol": "FLUXUSDT",
@@ -246,131 +279,142 @@
       "pnl": -30.0
     },
     {
-      "entry_t": 1796339100000,
-      "exit_t": 1796439000000,
+      "entry_t": 1796142900000,
+      "exit_t": 1796304900000,
+      "r": 4.5,
+      "stop_pct": 0.008364662713139154,
+      "is_buy": false,
+      "entry_price": 0.002001,
+      "symbol": "CELRUSDT",
+      "risk_dollars": 20.0,
+      "pnl": 82.827
+    },
+    {
+      "entry_t": 1796337300000,
+      "exit_t": 1796439900000,
       "r": -1.0,
-      "stop_pct": 0.0027746343337603386,
+      "stop_pct": 0.002774729238853879,
       "is_buy": true,
       "entry_price": 0.00258,
       "symbol": "SYSUSDT",
       "risk_dollars": 20.0,
-      "pnl": -41.6245
+      "pnl": -41.6237
     },
     {
-      "entry_t": 1796444400000,
-      "exit_t": 1796490300000,
+      "entry_t": 1796445300000,
+      "exit_t": 1796491200000,
       "r": -1.0,
-      "stop_pct": 0.0042674443636334354,
+      "stop_pct": 0.004256437035506501,
       "is_buy": true,
       "entry_price": 0.00258,
       "symbol": "SYSUSDT",
       "risk_dollars": 20.0,
-      "pnl": -34.0599
+      "pnl": -34.0963
     },
     {
-      "entry_t": 1796560500000,
-      "exit_t": 1796565900000,
+      "entry_t": 1796561400000,
+      "exit_t": 1796564100000,
       "r": -1.0,
-      "stop_pct": 0.0072631765733806196,
+      "stop_pct": 0.007097841516254133,
       "is_buy": false,
       "entry_price": 0.02888,
       "symbol": "ONTUSDT",
       "risk_dollars": 20.0,
-      "pnl": -28.2608
+      "pnl": -28.4533
     },
     {
-      "entry_t": 1796528100000,
-      "exit_t": 1796568600000,
+      "entry_t": 1796526300000,
+      "exit_t": 1796569500000,
       "r": 4.5,
-      "stop_pct": 0.006335999286265954,
+      "stop_pct": 0.006832036611904731,
       "is_buy": false,
       "entry_price": 0.246,
       "symbol": "XNOUSDT",
       "risk_dollars": 20.0,
-      "pnl": 80.5303
+      "pnl": 81.2178
     },
     {
-      "entry_t": 1796571300000,
-      "exit_t": 1796590200000,
+      "entry_t": 1796569500000,
+      "exit_t": 1796588400000,
       "r": -1.0,
-      "stop_pct": 0.006088245111449265,
+      "stop_pct": 0.006368050369992833,
       "is_buy": false,
       "entry_price": 0.02921,
       "symbol": "ONTUSDT",
       "risk_dollars": 20.0,
-      "pnl": -29.8551
+      "pnl": -29.422
     },
     {
-      "entry_t": 1796574000000,
-      "exit_t": 1796595600000,
+      "entry_t": 1796574900000,
+      "exit_t": 1796596500000,
       "r": 4.5,
-      "stop_pct": 0.008246985319145394,
+      "stop_pct": 0.008197092194325396,
       "is_buy": false,
       "entry_price": 0.001605,
       "symbol": "CELRUSDT",
       "risk_dollars": 20.0,
-      "pnl": 82.7246
+      "pnl": 82.6803
     },
     {
-      "entry_t": 1796614500000,
-      "exit_t": 1796619900000,
-      "r": 4.5,
-      "stop_pct": 0.0057990302118458925,
-      "is_buy": false,
-      "entry_price": 0.03004,
-      "symbol": "ONTUSDT",
-      "risk_dollars": 20.0,
-      "pnl": 79.6534
-    },
-    {
-      "entry_t": 1796603700000,
-      "exit_t": 1796657700000,
+      "entry_t": 1796585700000,
+      "exit_t": 1796631600000,
       "r": -1.0,
-      "stop_pct": 0.0061895424299317605,
+      "stop_pct": 0.006323226737360179,
+      "is_buy": false,
+      "entry_price": 0.25,
+      "symbol": "XNOUSDT",
+      "risk_dollars": 20.0,
+      "pnl": -29.4888
+    },
+    {
+      "entry_t": 1796637000000,
+      "exit_t": 1796642400000,
+      "r": -1.0,
+      "stop_pct": 0.004267320362825847,
+      "is_buy": false,
+      "entry_price": 0.258,
+      "symbol": "XNOUSDT",
+      "risk_dollars": 20.0,
+      "pnl": -34.0603
+    },
+    {
+      "entry_t": 1796604600000,
+      "exit_t": 1796658600000,
+      "r": -1.0,
+      "stop_pct": 0.006186454533397384,
       "is_buy": false,
       "entry_price": 1.81,
       "symbol": "ILVUSDT",
       "risk_dollars": 20.0,
-      "pnl": -29.6938
+      "pnl": -29.6986
     },
     {
-      "entry_t": 1796625300000,
-      "exit_t": 1796660400000,
-      "r": 4.5,
-      "stop_pct": 0.007000615149589502,
-      "is_buy": false,
-      "entry_price": 0.0412,
-      "symbol": "FLUXUSDT",
-      "risk_dollars": 20.0,
-      "pnl": 81.4293
-    },
-    {
-      "entry_t": 1796660400000,
-      "exit_t": 1796744100000,
+      "entry_t": 1796661300000,
+      "exit_t": 1796745000000,
       "r": -1.0,
-      "stop_pct": 0.0028107255023553396,
+      "stop_pct": 0.0028059765135524848,
       "is_buy": false,
       "entry_price": 0.001574,
       "symbol": "CELRUSDT",
       "risk_dollars": 20.0,
-      "pnl": -41.3468
+      "pnl": -41.3829
     },
     {
-      "entry_t": 1796749500000,
-      "exit_t": 1796916900000,
+      "entry_t": 1796750400000,
+      "exit_t": 1796917800000,
       "r": -1.0,
-      "stop_pct": 0.003287444769465798,
+      "stop_pct": 0.0032870520997770702,
       "is_buy": false,
       "entry_price": 0.00165,
       "symbol": "CELRUSDT",
       "risk_dollars": 20.0,
-      "pnl": -38.2513
+      "pnl": -38.2534
     },
     {
-      "entry_t": 1796962800000,
-      "exit_t": 1797011400000,
+      "entry_t": 1796963700000,
+      "exit_t": 1797012300000,
       "r": 4.5,
-      "stop_pct": 0.0055700061196307426,
+      "stop_pct": 0.005570004968069688,
       "is_buy": true,
       "entry_price": 0.001613,
       "symbol": "CELRUSDT",
@@ -378,26 +422,48 @@
       "pnl": 79.228
     },
     {
-      "entry_t": 1797011400000,
-      "exit_t": 1797024900000,
+      "entry_t": 1797093300000,
+      "exit_t": 1797114900000,
       "r": -1.0,
-      "stop_pct": 0.004329028735032411,
-      "is_buy": false,
-      "entry_price": 11.37,
-      "symbol": "COMPUSDT",
-      "risk_dollars": 20.0,
-      "pnl": -33.8599
-    },
-    {
-      "entry_t": 1797092400000,
-      "exit_t": 1797116700000,
-      "r": -1.0,
-      "stop_pct": 0.0018451082472165097,
+      "stop_pct": 0.0018451082145975195,
       "is_buy": true,
       "entry_price": 0.001624,
       "symbol": "CELRUSDT",
       "risk_dollars": 20.0,
       "pnl": -52.5184
+    },
+    {
+      "entry_t": 1797217500000,
+      "exit_t": 1797220200000,
+      "r": -1.0,
+      "stop_pct": 0.002086563484564373,
+      "is_buy": false,
+      "entry_price": 0.1272,
+      "symbol": "CRVUSDT",
+      "risk_dollars": 20.0,
+      "pnl": -48.7554
+    },
+    {
+      "entry_t": 1797225600000,
+      "exit_t": 1797228300000,
+      "r": -1.0,
+      "stop_pct": 0.0019741684029767684,
+      "is_buy": false,
+      "entry_price": 0.1278,
+      "symbol": "CRVUSDT",
+      "risk_dollars": 20.0,
+      "pnl": -50.3925
+    },
+    {
+      "entry_t": 1797266100000,
+      "exit_t": 1797303900000,
+      "r": 4.5,
+      "stop_pct": 0.0023329844705343313,
+      "is_buy": false,
+      "entry_price": 0.001607,
+      "symbol": "CELRUSDT",
+      "risk_dollars": 20.0,
+      "pnl": 64.2819
     }
   ]
 }
